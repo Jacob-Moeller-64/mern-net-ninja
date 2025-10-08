@@ -1,6 +1,7 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const workoutRoutes = require("./routes/workouts");
+const userRoutes = require("./routes/user");
 const dotenv = require("dotenv");
 dotenv.config();
 
@@ -19,6 +20,7 @@ const mongo_uri = process.env.MONGO_URI;
 
 // routes
 app.use("/api/workouts", workoutRoutes);
+app.use("/api/user", userRoutes);
 
 // connect to db
 mongoose
